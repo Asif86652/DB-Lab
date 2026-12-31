@@ -1,0 +1,7 @@
+env/
+__pycache__/
+credentials.json
+token.json
+GCR_Lab_Tasks/
+.env
+*.pyc
